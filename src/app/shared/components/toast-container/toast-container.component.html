@@ -1,0 +1,13 @@
+<section class="toast-container">
+  <article
+    *ngFor="let toast of toasts$ | async; trackBy: trackByToastId"
+    class="toast"
+    [class.toast-success]="toast.type === 'success'"
+    [class.toast-error]="toast.type === 'error'"
+  >
+    <p>{{ toast.message }}</p>
+    <button type="button" (click)="dismiss(toast.id)" aria-label="Dismiss notification">
+      x
+    </button>
+  </article>
+</section>

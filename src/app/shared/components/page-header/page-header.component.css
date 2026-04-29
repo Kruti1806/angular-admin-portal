@@ -1,0 +1,17 @@
+.page-header {
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-titles h1 {
+  margin: 0;
+  color: #1f2a44;
+}
+
+.header-titles p {
+  margin-top: 0.25rem;
+  color: #4e5d78;
+  margin-bottom: 0;
+}
